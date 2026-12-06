@@ -49,7 +49,7 @@ hf download F0R1ST/act_so101_grasp_final \
 
 1. **恢复设备与视角。** 识别主从臂串口，在本机完成标定，并在预览中核对两路图像与首页示教的视角。部署时提供 `observation.images.front`（640 × 480）、`observation.images.side`（160 × 120）以及训练字段顺序下的六维状态。
 2. **接入策略。** v0.4.4 教程通过 `lerobot-record` 的 `--policy.path=checkpoints/act_so101_grasp_final` 运行已有策略。将 `--robot.type` 设为 `so101_follower`，提供本机的串口、已标定的设备 ID 和相机配置。预处理器归一化输入，后处理器将预测动作还原为从臂的位置指令。[预处理器](../artifacts/v4/model/policy_preprocessor.json) · [后处理器](../artifacts/v4/model/policy_postprocessor.json)
-3. **记录自主试抓。** 将策略运行单独保存为评测回合，观察夹爪是否闭合在目标上，以及目标是否随夹爪抬起。现存的 `eval_so101_grasping` 元数据中回合数和帧数均为零。已有的约五次尝试、约两次成功来自现场回忆。
+3. **记录自主试抓。** 观察夹爪是否闭合在目标上，以及目标是否随夹爪抬起。现场测试者确认，10 次自主试抓中成功 6 次。现存的 `eval_so101_grasping` 元数据中回合数和帧数均为零，逐次日志未留存。
 
 ## 4. 抖动与视觉条件
 
