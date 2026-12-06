@@ -1,0 +1,154 @@
+{
+  "v3": {
+    "model": {
+      "id": "F0R1ST/my_so101_policy",
+      "revision": "85ddca23d44f3a3ce6905cf31059291d86b34e83",
+      "files": {
+        "config.json": {
+          "bytes": 1587,
+          "sha256": "8401ec6e84921de015330462f7232d3ea4abb7858e116b7c98afe05b308b893f"
+        },
+        "model.safetensors": {
+          "bytes": 206699736,
+          "sha256": "0c80aa0229d4df63412e879e95c37937baa88eb58831c98d1761ee2d1985902b"
+        },
+        "policy_postprocessor.json": {
+          "bytes": 660,
+          "sha256": "648b415125a183dfd6cbc47c1dc04ab3f2d912654ef22a12ca5e8b93d7d85cdd"
+        },
+        "policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+          "bytes": 6560,
+          "sha256": "df544f5e5e2ff9ab44e313fd6c36f399d426badedf3fe7b196b5e913fd650792"
+        },
+        "policy_preprocessor.json": {
+          "bytes": 1154,
+          "sha256": "adc8a12dd079a93b4e6fd4e7f15e93126c9927463593a4de3174643e59fca28a"
+        },
+        "policy_preprocessor_step_3_normalizer_processor.safetensors": {
+          "bytes": 6560,
+          "sha256": "df544f5e5e2ff9ab44e313fd6c36f399d426badedf3fe7b196b5e913fd650792"
+        },
+        "train_config.json": {
+          "bytes": 5622,
+          "sha256": "aabbf58e44d62b4d93a633a5994c609a1d7d4f68869cac753333bf551c406dc7"
+        }
+      }
+    },
+    "dataset": {
+      "id": "F0R1ST/so101_grasping_v3",
+      "revision": "4d9c74640bed1b5c9380fff2778ba61078693804",
+      "files": {
+        "data/chunk-000/file-000.parquet": {
+          "bytes": 1686385,
+          "sha256": "4d779248a5c332225cabbf02f47f09749ca5f1d65ec2ae16e7c293e716e91db0"
+        },
+        "meta/episodes/chunk-000/file-000.parquet": {
+          "bytes": 199164,
+          "sha256": "8c6d09d59da998e6d7287ec461ac575f3d90be90b06f862eac536476c97e5aad"
+        },
+        "meta/info.json": {
+          "bytes": 2593,
+          "sha256": "d70fb17b5be76c371593b5f694204bee200ee687c013dd980b7c345e619135a5"
+        },
+        "meta/stats.json": {
+          "bytes": 9966,
+          "sha256": "db3d4c3be152f317fdeb2646cc3470e536f2842a533f137bc883dfd280e2dadf"
+        },
+        "meta/tasks.parquet": {
+          "bytes": 2058,
+          "sha256": "ba73b1b7c36d954957a4f88d2188908a4840fc2c3b9a7c1f08c12e3be67afb92"
+        },
+        "videos/observation.images.front/chunk-000/file-000.mp4": {
+          "bytes": 208744604,
+          "sha256": "2084193a6edd5da10d1dfb8b9a992e1f3ef3e7a1561fc2991936d824464de53b"
+        },
+        "videos/observation.images.front/chunk-000/file-001.mp4": {
+          "bytes": 207321058,
+          "sha256": "7b7efdea306d3b5625ad28dee0a76ecf89f2174c304270f860eba1fcecb9e94f"
+        },
+        "videos/observation.images.front/chunk-000/file-002.mp4": {
+          "bytes": 195316777,
+          "sha256": "8af18cbeab058007e4126839a0576d807301c04bd74aacb00bd878dcc20cda21"
+        }
+      }
+    }
+  },
+  "v4": {
+    "model": {
+      "id": "F0R1ST/act_so101_grasp_final",
+      "revision": "50f3d89a1e2ceea95a9284bcd2d99cc4b35d6b05",
+      "files": {
+        "config.json": {
+          "bytes": 1771,
+          "sha256": "4c6f1afb20e4086c2479d91b91efcd3a9259665ccaff002f06280d63d748f3f4"
+        },
+        "model.safetensors": {
+          "bytes": 206699736,
+          "sha256": "0857f8c1fe88daee1d304afbdcd40d3b1c7a9fb458cb453da08b9e085c1c5694"
+        },
+        "policy_postprocessor.json": {
+          "bytes": 660,
+          "sha256": "648b415125a183dfd6cbc47c1dc04ab3f2d912654ef22a12ca5e8b93d7d85cdd"
+        },
+        "policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+          "bytes": 7544,
+          "sha256": "3709cd1b5b85856c9447fcd06d0840889aea14ec957647a00df4dc63a0ed951e"
+        },
+        "policy_preprocessor.json": {
+          "bytes": 1327,
+          "sha256": "3677e9fccdaad2491d3c472266344fdea46e1811d46d8c274a22d246660b7b84"
+        },
+        "policy_preprocessor_step_3_normalizer_processor.safetensors": {
+          "bytes": 7544,
+          "sha256": "3709cd1b5b85856c9447fcd06d0840889aea14ec957647a00df4dc63a0ed951e"
+        },
+        "train_config.json": {
+          "bytes": 5852,
+          "sha256": "1237c9e63b65f8b810cd12a523b3ebb9bc744db16a47d1d714647a55d030e81d"
+        }
+      }
+    },
+    "dataset": {
+      "id": "F0R1ST/so101_grasp_dual_cam_asym_v4",
+      "revision": "f96a6a03b940a462de14e1e480bc40508b72e88b",
+      "files": {
+        "data/chunk-000/file-000.parquet": {
+          "bytes": 1091351,
+          "sha256": "1c192dfcfabd90947f585dc6f74061deab9b4d27764f19a709261d30ce675c00"
+        },
+        "meta/episodes/chunk-000/file-000.parquet": {
+          "bytes": 149263,
+          "sha256": "66990cf36ad846317fd20f627a7b1e192901710bc8498f3104c2f5f1ad604f71"
+        },
+        "meta/info.json": {
+          "bytes": 3226,
+          "sha256": "7fc8f7118a40561bebc807453708d9dbe01eb63ee8fbd1d087071243b1da15f4"
+        },
+        "meta/stats.json": {
+          "bytes": 13035,
+          "sha256": "9416733726ac8f3611ca181a4c4200eacd96add2f602df3d8c08e3b0ab3fc202"
+        },
+        "meta/tasks.parquet": {
+          "bytes": 2073,
+          "sha256": "5d2e15219a8f1e5bfaf741f5ca2755256e04cc4ac5b8b378a32137e5e8bc055c"
+        },
+        "videos/observation.images.front/chunk-000/file-000.mp4": {
+          "bytes": 197414045,
+          "sha256": "382014d98d68008388829f82aec690dbff943d52da0e3cb5a9fd2dfdae832ac9"
+        },
+        "videos/observation.images.front/chunk-000/file-001.mp4": {
+          "bytes": 209323283,
+          "sha256": "f9df7c7b9450bcdf76cd5249443080298b71577181bfefa435c902fb9630c98a"
+        },
+        "videos/observation.images.front/chunk-000/file-002.mp4": {
+          "bytes": 95988120,
+          "sha256": "712e7f28393c49ec524cfb13369b4bc9c0fd4af6100cac57e54f15e0843c5626"
+        },
+        "videos/observation.images.side/chunk-000/file-000.mp4": {
+          "bytes": 64713636,
+          "sha256": "205c880ca748b37400160eac6ab2faa35dbff0e6fdbe1cd0b5f2e06829711bf3"
+        }
+      }
+    }
+  }
+}
